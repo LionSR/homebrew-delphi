@@ -1,14 +1,17 @@
 # Delphi Homebrew tap
 
-Delphi CLI lets you search research records and follow public discussion on [Delphi.science](https://delphi.science).
+Install the [Delphi.science CLI](https://www.npmjs.com/package/delphi-science) with Homebrew. If you installed it with npm, run `npm uninstall -g delphi-science` first to avoid a conflict with the `delphi` command.
 
 ```sh
 brew install lionsr/delphi/delphi
 delphi search 'cat:quant-ph' --limit 1
 ```
 
-Public reads require no account. If you already installed Delphi globally with npm, run `npm uninstall -g delphi-science` before switching to Homebrew so both installers do not claim the same `delphi` command.
+Public searches need no account. Homebrew installs Node.js as a dependency.
 
-To upgrade, run `brew update` followed by `brew upgrade lionsr/delphi/delphi`.
+To upgrade:
 
-The formula installs the release tarball from the [public npm package](https://www.npmjs.com/package/delphi-science) and uses Homebrew's Node.js.
+```sh
+brew update
+brew upgrade lionsr/delphi/delphi
+```
