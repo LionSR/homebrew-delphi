@@ -1,0 +1,20 @@
+name: Test Homebrew tap
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Formula/**'
+      - '.github/workflows/test.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  install:
+    runs-on: macos-latest
+    steps:
+      - name: Install Delphi from the tap
+        run: brew install lionsr/delphi/delphi
+      - name: Test the installed formula
+        run: brew test lionsr/delphi/delphi
