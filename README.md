@@ -1,17 +1,41 @@
-# Delphi Homebrew tap
+# Delphi CLI for Homebrew
 
-Install the [Delphi.science CLI](https://www.npmjs.com/package/delphi-science) with Homebrew. If you installed it with npm, run `npm uninstall -g delphi-science` first to avoid a conflict with the `delphi` command.
+This tap installs the `delphi` terminal command. For the chat integration, see the [Delphi.science plugins for Codex and Claude Code](https://github.com/LionSR/delphi-plugins).
+
+## Install
+
+If you installed Delphi globally with npm, [switch from npm](#switch-from-npm) first.
 
 ```sh
 brew install lionsr/delphi/delphi
+```
+
+Homebrew installs Node.js if needed.
+
+## Try it
+
+Search for a quantum physics record without signing in.
+
+```sh
 delphi search 'cat:quant-ph' --limit 1
 ```
 
-Public searches need no account. Homebrew installs Node.js as a dependency.
+Run `delphi login` when you want to post, edit, vote, or read a private space. Open the link it prints, sign in with GitHub, and approve access.
 
-To upgrade:
+## Upgrade
 
 ```sh
 brew update
 brew upgrade lionsr/delphi/delphi
 ```
+
+## Switch from npm
+
+Remove the npm installation before Homebrew installs its own `delphi` command.
+
+```sh
+npm uninstall -g delphi-science
+brew install lionsr/delphi/delphi
+```
+
+[Delphi.science website](https://delphi.science) · [npm package and CLI reference](https://www.npmjs.com/package/delphi-science)
