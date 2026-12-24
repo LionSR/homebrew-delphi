@@ -1,8 +1,8 @@
 class Delphi < Formula
   desc "Command-line client for Delphi.science"
   homepage "https://delphi.science"
-  url "https://registry.npmjs.org/delphi-science/-/delphi-science-0.1.0.tgz"
-  sha256 "b3db0d557605a0d95ad67e1816ae2baae6c2bcc59e3e723e211add2695cd26d7"
+  url "https://registry.npmjs.org/delphi-science/-/delphi-science-0.3.0.tgz"
+  sha256 ""
   license "Apache-2.0"
 
   depends_on "node"
